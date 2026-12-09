@@ -242,10 +242,10 @@ DSA & Systems Foundations (282 LeetCode Problems Solved: 185 Easy Â· 92 Medium Â
   <table border="0">
     <tr>
       <td width="50%">
-        <img src="https://github-readme-stats.vercel.app/api?username=nittasamith1&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f2fe&icon_color=00f2fe&text_color=c9d1d9" alt="Samith's GitHub Stats" width="100%" />
+        <img src="https://github-readme-stats-fast.vercel.app/api?username=nittasamith1&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f2fe&icon_color=00f2fe&text_color=c9d1d9" alt="Samith's GitHub Stats" width="100%" />
       </td>
       <td width="50%">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nittasamith1&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f2fe&text_color=c9d1d9" alt="Top Languages" width="100%" />
+        <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=nittasamith1&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f2fe&text_color=c9d1d9" alt="Top Languages" width="100%" />
       </td>
     </tr>
     <tr>
