@@ -25,7 +25,7 @@
       <img src="https://img.shields.io/badge/Email-samithnitta6%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
     <a href="https://github.com/nittasamith1?tab=repositories">
-      <img src="https://img.shields.io/badge/GitHub-32%2B%20Repos-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
+      <img src="https://img.shields.io/badge/GitHub-All%20Repositories-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
     </a>
   </p>
 
@@ -162,11 +162,9 @@ I am a **Third-Year B.Tech AIML undergraduate** at **Aditya University** (**9.20
 | **Smart Logistics Analytics** | End-to-end supply chain pipeline, SQL querying, and Power BI dashboards | `Python` &bull; `SQL` &bull; `Power BI` | [Repo](https://github.com/nittasamith1/Smart-Logistics-Supply-Chain-Analytics) |
 
 <details>
-  <summary><b>📚 Click to expand First-Principles ML Implementations, Research & Open-Source Contributions</b></summary>
+  <summary><b>📚 Click to expand First-Principles ML Implementations &amp; Research Projects</b></summary>
   <br/>
   <ul>
-    <li><b>Open Source &mdash; <a href="https://github.com/nittasamith1/CodeMonk">CodeMonk</a></b>: AI-powered codebase intelligence platform utilizing Spring Boot, Spring AI, RAG, knowledge graphs, and AST analysis.</li>
-    <li><b>Open Source &mdash; <a href="https://github.com/nittasamith1/Task-Tracker">Task Tracker CLI</a></b>: Java command-line task management utility with structured JSON persistence.</li>
     <li><b><a href="https://github.com/nittasamith1/data-analysis-ml-toolkit">Data Analysis &amp; ML Toolkit</a></b>: Matrix operations, cleaning pipelines, and linear regression implemented from scratch in pure NumPy.</li>
     <li><b><a href="https://github.com/nittasamith1/Logistic-Regression-From-Scratch">Logistic Regression From Scratch</a></b>: Sigmoid activation, gradient descent, and binary cross-entropy loss benchmarked against Scikit-Learn.</li>
     <li><b><a href="https://github.com/nittasamith1/Deep_Learning_Mini_Projects">Deep Learning Architectures Suite</a></b>: Neural networks, backpropagation, CNN vision experiments, and convergence analysis.</li>
