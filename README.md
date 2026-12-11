@@ -1,121 +1,220 @@
-# Samith Nitta
+<div align="center">
 
-**AI/ML & Software Engineering Student | Python | Backend Development | Applied Machine Learning**
+# Hi, I'm Samith Nitta 👋
 
-B.Tech student in Artificial Intelligence and Machine Learning at **Aditya University (2024–2028)**. I enjoy building practical software applications that combine backend development, data-driven features, and machine learning.
+### AI/ML Student | Python Developer | Backend & Applied AI
 
-Currently seeking **Software Engineering, Python Backend, and AI/ML internship opportunities**.
+Building practical software solutions by combining **Software Engineering, Machine Learning, and AI**.
 
-[Portfolio](https://samith-portfolio-ten.vercel.app/) ·
-[LinkedIn](https://www.linkedin.com/in/samithnitta/) ·
-[LeetCode](https://leetcode.com/u/nittasamith2/) ·
-[Email](mailto:samithnitta6@gmail.com)
+<br/>
 
----
+<a href="https://samith-portfolio-ten.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/samithnitta/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:samithnitta6@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
-## Technical Skills
-
-| Area | Technologies |
-|---|---|
-| Programming | Python, Java, C++, SQL |
-| Backend | FastAPI, Django REST Framework, Spring Boot |
-| Frontend | React, HTML, CSS, Tailwind CSS |
-| Databases | PostgreSQL, MySQL, MongoDB, Firestore |
-| Machine Learning | Scikit-learn, XGBoost, PyTorch, Pandas, NumPy |
-| AI & GenAI | NLP, RAG, LangChain, LangGraph, SHAP, Grad-CAM |
-| Tools & Platforms | Git, GitHub, Docker, Vercel, Render, Google Cloud Run |
+</div>
 
 ---
 
-## Selected Projects
+## 👨‍💻 About Me
 
-### 1. GeoMind AI — Urban Traffic Intelligence
-
-A traffic forecasting and decision-support application using machine learning and explainable AI.
-
-- Trains an XGBoost model using weather and time-based features to estimate traffic volume.
-- Uses SHAP to help explain model predictions.
-- Includes a conversational interface built with Google Gemini and LangGraph.
-- **Technologies:** Python, FastAPI, XGBoost, SHAP, LangGraph, Gemini, Google Cloud Run.
-
-[Live Application](https://geomind---ai.web.app) · [GitHub Repository](https://github.com/nittasamith1/geomind-ai)
-
-### 2. RentTogether — Campus Resource Sharing Platform
-
-A platform for students to list, discover, and rent shared resources.
-
-- Includes user verification, equipment listings, booking workflows, and rental handover features.
-- Uses PostgreSQL transactions and row-level locking to help prevent conflicting bookings.
-- **Technologies:** Django REST Framework, React, TypeScript, PostgreSQL, Scikit-learn, Docker.
-
-[Live Application](https://renttogether.vercel.app/) · [API Health](https://renttogether.onrender.com/api/v1/health/) · [GitHub Repository](https://github.com/nittasamith1/RentTogether)
-
-### 3. RailPulse AI — Railway Information & Prediction
-
-A railway information application combining predictive models with a retrieval-based passenger assistant.
-
-- Includes train and station data, ETA and delay prediction models, and SHAP-based explanations.
-- Uses retrieval-based responses to help answer passenger questions from reference information.
-- **Technologies:** Python, FastAPI, XGBoost, SHAP, LangChain, RAG, React, Pytest, Docker.
-
-[GitHub Repository](https://github.com/nittasamith1/RailPulse)
-
-### 4. CropPulse AI — Crop Intelligence Platform
-
-An agriculture-focused application for crop disease classification and farm-related insights.
-
-- Uses an EfficientNet-B0 image classification model for crop leaf disease identification.
-- Includes Grad-CAM visual explanations and soil-moisture prediction features.
-- Provides farm information through a map-based interface.
-- **Technologies:** Python, FastAPI, PyTorch, XGBoost, MongoDB Atlas, Leaflet.js, Docker.
-
-[Live Application](https://crop-pulse-agriculture-ai.vercel.app) · [GitHub Repository](https://github.com/nittasamith1/CropPulse-Agriculture-AI)
+- 🎓 B.Tech student in **Artificial Intelligence & Machine Learning** at Aditya University.
+- 💻 Interested in **Python Development, Backend Engineering, and Applied AI/ML**.
+- 🧠 Learning to build scalable applications and production-oriented AI systems.
+- 🚀 Enjoy building projects that solve practical problems.
+- 🎯 Currently looking for **Software Engineering, Python Backend, and AI/ML internship opportunities**.
 
 ---
 
-## Additional Projects
+## 🛠️ Tech Stack
 
-- [Credit Card Fraud Detection](https://github.com/nittasamith1/intelligent-credit-card-fraud-detection) — Classification with imbalanced data and SMOTE.
-- [Revenue Intelligence Platform](https://github.com/nittasamith1/revenue-intelligence-platform) — Customer segmentation and time-series forecasting.
-- [Smart Task Scheduler](https://github.com/nittasamith1/smart-task-scheduler-java) — Java task scheduling using priority queues and multithreading.
-- [Predictive Maintenance](https://github.com/nittasamith1/Predictive-Maintenance-using-XGBoost) — Machine learning for equipment failure prediction.
-- [Smart Logistics Analytics](https://github.com/nittasamith1/Smart-Logistics-Supply-Chain-Analytics) — Supply-chain analysis using Python, SQL, and Power BI.
+### Programming Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-[View All Repositories](https://github.com/nittasamith1?tab=repositories)
+### Backend & Web Development
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
----
+### AI / Machine Learning
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-EC6B23?style=flat-square)
 
-## Problem Solving
-
-I practice Data Structures and Algorithms on LeetCode, covering:
-
-- Arrays and Strings
-- Hashing
-- Linked Lists
-- Stacks and Queues
-- Trees and Graphs
-- Binary Search
-- Sliding Window
-- Greedy Algorithms
-- Dynamic Programming
-
-[View My LeetCode Profile](https://leetcode.com/u/nittasamith2/)
-
----
-
-## Education
-
-**B.Tech — Artificial Intelligence and Machine Learning**
-
-Aditya University  
-2024–2028
+### Databases & Tools
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
 ---
 
-## Connect With Me
+## 🚀 Featured Projects
 
-- **Portfolio:** https://samith-portfolio-ten.vercel.app/
-- **LinkedIn:** https://www.linkedin.com/in/samithnitta/
-- **GitHub:** https://github.com/nittasamith1
-- **LeetCode:** https://leetcode.com/u/nittasamith2/
-- **Email:** samithnitta6@gmail.com
+<table>
+<tr>
+<td width="50%">
+
+### 🌍 GeoMind AI
+Urban Traffic Intelligence Platform.
+
+- Traffic prediction and congestion analysis.
+- Machine learning-based forecasting.
+- Interactive geospatial dashboard.
+
+**Tech:** Python, FastAPI, XGBoost, React
+
+<a href="https://geomind---ai.web.app/">Live Demo</a> ·
+<a href="https://github.com/nittasamith1/geomind-ai">Source Code</a>
+
+</td>
+<td width="50%">
+
+### 🏠 RentTogether
+Campus Resource Sharing Platform.
+
+- Connects students to share resources.
+- Resource listings and management.
+- Backend APIs and database integration.
+
+**Tech:** Django REST, React, TypeScript, PostgreSQL
+
+<a href="https://renttogether.vercel.app/">Live Demo</a> ·
+<a href="https://github.com/nittasamith1/RentTogether">Source Code</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+
+### 🚆 RailPulse AI
+AI-powered railway intelligence project.
+
+- Railway-related prediction and analysis.
+- AI-assisted information retrieval.
+- RAG-based application concepts.
+
+**Tech:** Python, Machine Learning, RAG
+
+<a href="https://github.com/nittasamith1/RailPulse">Source Code</a>
+
+</td>
+<td width="50%">
+
+### 🌱 CropPulse AI
+AI-powered agricultural intelligence platform.
+
+- Crop disease identification.
+- Machine learning-based predictions.
+- Agriculture-focused application.
+
+**Tech:** Python, EfficientNet-B0, FastAPI, MongoDB
+
+<a href="https://crop-pulse-agriculture-ai.vercel.app">Live Demo</a> ·
+<a href="https://github.com/nittasamith1/CropPulse-Agriculture-AI">Source Code</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+
+
+### 📊 Credit Card Fraud Detection
+Machine learning-based fraud detection.
+
+- Fraud classification.
+- Data preprocessing and model evaluation.
+- Imbalanced dataset handling.
+
+**Tech:** Python, Scikit-learn, Pandas
+
+<a href="https://github.com/nittasamith1/intelligent-credit-card-fraud-detection">Source Code</a>
+
+</td>
+</tr>
+</table>
+
+---
+
+## 📌 More Projects
+
+- [Revenue Intelligence Platform](https://github.com/nittasamith1/revenue-intelligence-platform)
+- [Predictive Maintenance using XGBoost](https://github.com/nittasamith1/Predictive-Maintenance-using-XGBoost)
+- [Smart Logistics Analytics](https://github.com/nittasamith1/Smart-Logistics-Supply-Chain-Analytics)
+- [Smart Desktop Task Scheduler](https://github.com/nittasamith1/smart-task-scheduler-java)
+- [Data Analysis & ML Toolkit](https://github.com/nittasamith1/data-analysis-ml-toolkit)
+- [Logistic Regression From Scratch](https://github.com/nittasamith1/Logistic-Regression-From-Scratch)
+
+---
+
+## 📈 GitHub Statistics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=nittasamith1&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nittasamith1&layout=compact&theme=github_dark&hide_border=true" />
+
+<br/><br/>
+
+<img width="90%" src="https://streak-stats.demolab.com?user=nittasamith1&theme=github-dark-blue&hide_border=true" />
+
+</div>
+
+---
+
+## 💡 Problem Solving
+
+I regularly practice Data Structures and Algorithms to strengthen my problem-solving skills.
+
+<div align="center">
+
+<a href="https://leetcode.com/u/nittasamith2/">
+  <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+</a>
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+I'm open to connecting with developers, collaborating on interesting projects, and exploring internship opportunities.
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/samithnitta/">
+  <img src="https://img.shields.io/badge/LinkedIn-Samith_Nitta-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://github.com/nittasamith1">
+  <img src="https://img.shields.io/badge/GitHub-nittasamith1-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="mailto:samithnitta6@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<br/><br/>
+
+**Building. Learning. Improving.**
+
+</div>
