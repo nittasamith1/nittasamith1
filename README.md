@@ -5,7 +5,7 @@
 
   <!-- Animated Typing Headline -->
   <a href="https://samith-portfolio-ten.vercel.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=00F2FE&center=true&vCenter=true&random=false&width=800&lines=AI+Software+Engineer+%7C+B.Tech+AIML+%40+Aditya+University+(9.20+CGPA);Shipping+Production+AI+Products%3A+GeoMind+%E2%80%A2+RentTogether+%E2%80%A2+RailPulse;FastAPI+%E2%80%A2+Django+REST+%E2%80%A2+Spring+Boot+%E2%80%A2+PyTorch+%E2%80%A2+XGBoost+%E2%80%A2+LangGraph;Explainable+AI+(SHAP+%26+Grad-CAM)+%26+Zero-Hallucination+RAG+Agents;280%2B+DSA+Problems+Solved+on+LeetCode+%7C+Seeking+AI%2FML+%26+SDE+Internships" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=00F2FE&center=true&vCenter=true&random=false&width=800&lines=AI+Software+Engineer+%7C+B.Tech+AIML+%40+Aditya+University+(9.20+CGPA);Shipping+Production+AI+Products%3A+GeoMind+%E2%80%A2+RentTogether+%E2%80%A2+RailPulse+%E2%80%A2+CropPulse;FastAPI+%E2%80%A2+Django+REST+%E2%80%A2+PyTorch+%E2%80%A2+XGBoost+%E2%80%A2+LangGraph+%E2%80%A2+React;Explainable+AI+(SHAP+%26+Grad-CAM)+%26+Zero-Hallucination+RAG+Agents;295+DSA+Problems+Solved+on+LeetCode+%7C+Seeking+AI%2FML+%26+SDE+Internships" alt="Typing SVG" />
   </a>
 
   <br/><br/>
@@ -19,7 +19,7 @@
       <img src="https://img.shields.io/badge/LinkedIn-Samith%20Nitta-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
     <a href="https://leetcode.com/u/nittasamith2/" target="_blank">
-      <img src="https://img.shields.io/badge/LeetCode-282%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+      <img src="https://img.shields.io/badge/LeetCode-295%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
     </a>
     <a href="mailto:samithnitta6@gmail.com">
       <img src="https://img.shields.io/badge/Email-samithnitta6%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
@@ -40,16 +40,16 @@
 
 ### 👨‍💻 Engineering Identity & Recruiter Snapshot
 
-I am a **Third-Year B.Tech AIML undergraduate** at **Aditya University** (**9.20 / 10 CGPA**) focused on **building end-to-end, production-deployed AI products and scalable backend systems**. I combine **machine learning & explainable AI (XGBoost, PyTorch, SHAP, LangGraph, RAG)** with **production systems engineering (FastAPI, Django REST, Spring Boot, PostgreSQL concurrency, Docker, Cloud Run, Vercel)** and **280+ DSA problems solved on LeetCode**.
+I am a **Third-Year B.Tech AIML undergraduate** at **Aditya University** (**9.20 / 10 CGPA**) focused on **building end-to-end, production-deployed AI products and scalable backend systems**. I combine **machine learning & explainable AI (XGBoost, PyTorch, SHAP, LangGraph, RAG)** with **production systems engineering (FastAPI, Django REST, PostgreSQL concurrency, MongoDB Atlas, Docker, Cloud Run, Vercel)** and **295 DSA problems solved on LeetCode**.
 
 | Dimension | Verified Profile Summary |
 |:---|:---|
 | **Education** | B.Tech in **Artificial Intelligence & Machine Learning**, Aditya University *(Expected 2028)* &bull; **CGPA: 9.20 / 10.0** |
-| **Core Languages** | **Python** *(Primary)* &bull; **Java 21** &bull; **TypeScript / JavaScript** &bull; **C++** &bull; **SQL** |
+| **Core Languages** | **Python** *(Primary)* &bull; **Java** &bull; **TypeScript / JavaScript** &bull; **C++** &bull; **SQL** |
 | **AI, ML & GenAI** | **PyTorch**, **XGBoost**, **Scikit-Learn**, **SHAP (XAI)**, **LangGraph**, **LangChain**, **Google Gemini**, **RAG**, **Grad-CAM** |
-| **Backend & Systems** | **FastAPI**, **Django REST Framework**, **Spring Boot 3.4**, AsyncIO, JWT/RBAC, PostgreSQL (`SELECT FOR UPDATE`), Docker |
+| **Backend & Systems** | **FastAPI**, **Django REST Framework**, AsyncIO, JWT/RBAC, PostgreSQL (`SELECT FOR UPDATE`), Docker |
 | **Frontend & Cloud** | **React 18/19**, **TypeScript**, Vite, Tailwind CSS, TanStack Query, **Google Cloud Run**, **Firebase**, **Vercel**, **Render** |
-| **Problem Solving** | **282 LeetCode Problems Solved** *(185 Easy &bull; 92 Medium &bull; 5 Hard)* &bull; Strong OS, DBMS, Networks, OOP & SOLID |
+| **Problem Solving** | **295 LeetCode Problems Solved** *(188 Easy &bull; 102 Medium &bull; 5 Hard &bull; 80-day best streak)* |
 
 ---
 
@@ -122,7 +122,7 @@ I am a **Third-Year B.Tech AIML undergraduate** at **Aditya University** (**9.20
 
 ---
 
-### 🔬 Applied ML, Data Engineering & Core Systems
+### 🔬 Applied ML, Data Engineering, Core Systems & DSA
 
 | Project | Domain & Engineering Focus | Core Tech Stack | Repository |
 |:---|:---|:---|:---|
@@ -132,6 +132,7 @@ I am a **Third-Year B.Tech AIML undergraduate** at **Aditya University** (**9.20
 | **Expenses Tracker Pro** | Enterprise Python applying SOLID & GoF patterns (Singleton, Repository, Strategy) | `Python` &bull; `SOLID` &bull; `Design Patterns` | [Repo](https://github.com/nittasamith1/Expenses-Tracker-Pro) |
 | **Predictive Maintenance** | Industrial machine failure classification with mutual-info feature selection | `Python` &bull; `XGBoost` &bull; `ML` | [Repo](https://github.com/nittasamith1/Predictive-Maintenance-using-XGBoost) |
 | **Smart Logistics Analytics** | End-to-end supply chain pipeline, SQL querying, and Power BI dashboards | `Python` &bull; `SQL` &bull; `Power BI` | [Repo](https://github.com/nittasamith1/Smart-Logistics-Supply-Chain-Analytics) |
+| **LeetCode DSA Archive** | Topic-indexed solutions for 295 solved problems (80-day best streak) | `Java` &bull; `SQL` &bull; `Algorithms` | [Repo](https://github.com/nittasamith1/LeetCode_Problems) |
 
 <details>
   <summary><b>📚 Click to expand First-Principles ML Implementations &amp; Research Projects</b></summary>
@@ -151,7 +152,7 @@ I am a **Third-Year B.Tech AIML undergraduate** at **Aditya University** (**9.20
 #### 🔹 Languages
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Java%2021-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
@@ -167,8 +168,7 @@ I am a **Third-Year B.Tech AIML undergraduate** at **Aditya University** (**9.20
   <img src="https://img.shields.io/badge/LangGraph-FF4F00?style=flat-square&logo=diagram-next&logoColor=white" alt="LangGraph" />
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
   <img src="https://img.shields.io/badge/Google%20Gemini-4285F4?style=flat-square&logo=google&logoColor=white" alt="Gemini" />
-  <img src="https://img.shields.io/badge/RAG%20%26%20Vector%20Search-8A2BE2?style=flat-square&logo=openai&logoColor=white" alt="RAG" />
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="HuggingFace" />
+  <img src="https://img.shields.io/badge/RAG%20%26%20Semantic%20Search-8A2BE2?style=flat-square&logo=openai&logoColor=white" alt="RAG" />
   <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
   <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
 </p>
@@ -177,12 +177,11 @@ I am a **Third-Year B.Tech AIML undergraduate** at **Aditya University** (**9.20
 <p>
   <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
   <img src="https://img.shields.io/badge/Django%20REST-092E20?style=flat-square&logo=django&logoColor=white" alt="Django DRF" />
-  <img src="https://img.shields.io/badge/Spring%20Boot%203.4-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
   <img src="https://img.shields.io/badge/React%2018%2F19-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
   <img src="https://img.shields.io/badge/Tailwind%20CSS-38B2AC?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind" />
   <img src="https://img.shields.io/badge/PostgreSQL%20(Neon)-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/MongoDB%20Atlas-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/MySQL%208-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
   <img src="https://img.shields.io/badge/Firestore-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firestore" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/Google%20Cloud%20Run-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Cloud Run" />
@@ -196,11 +195,11 @@ I am a **Third-Year B.Tech AIML undergraduate** at **Aditya University** (**9.20
 ### 🧩 Algorithmic Problem Solving & Computer Science Foundations
 
 ```text
-DSA & Systems Foundations (282 LeetCode Problems Solved: 185 Easy · 92 Medium · 5 Hard)
-├── Core Structures       : Arrays, Strings, Linked Lists, Stacks, Monotonic Queues, Hash Maps
-├── Trees & Priority      : Binary Trees, BSTs, Heaps, Tries, Priority Queues
-├── Graph Algorithms      : BFS, DFS, Topological Sort, Shortest Paths, Union-Find
-├── Algorithmic Paradigms : Dynamic Programming, Greedy, Sliding Window, Two Pointers, Binary Search
+DSA & Systems Foundations (295 LeetCode Problems Solved: 188 Easy · 102 Medium · 5 Hard · 80-Day Best Streak)
+├── Core Structures       : Arrays & Matrix (134+), Strings (57+), Hash Tables (51+), Two Pointers (47+)
+├── Trees & Priority      : Binary Trees, Tries, Segment Trees, Heaps, Priority Queues
+├── Graph & String Algos  : BFS, DFS, KMP, Z-Algorithm, Manacher, Monotonic Stack
+├── Algorithmic Paradigms : Dynamic Programming, Greedy, Sliding Window, Binary Search, Backtracking
 └── CS & Architecture     : OOP & SOLID Principles, Design Patterns, OS Concurrency, ACID DBMS, Networks
 ```
 
