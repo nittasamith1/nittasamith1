@@ -1,11 +1,11 @@
 <div align="center">
 
   <!-- Header Banner -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0:00f2fe,50:4facfe,100:0f2027&height=210&section=header&text=Samith%20Nitta&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20Software%20Engineer%20%E2%80%A2%20Full-Stack%20Product%20Builder&descFontSize=19&descAlignY=62" width="100%" alt="Samith Nitta Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0:00f2fe,50:4facfe,100:0f2027&height=210&section=header&text=Samith%20Nitta&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Backend%20Software%20Engineer%20%E2%80%A2%20Python%20%E2%80%A2%20ML%20%26%20Distributed%20Systems&descFontSize=18&descAlignY=62" width="100%" alt="Samith Nitta Banner" />
 
   <!-- Animated Typing Headline -->
   <a href="https://samith-portfolio-ten.vercel.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=00F2FE&center=true&vCenter=true&random=false&width=800&lines=AI+Software+Engineer+%7C+B.Tech+AIML+%40+Aditya+University+(9.20+CGPA);Shipping+Production+AI+Products%3A+GeoMind+%E2%80%A2+RentTogether+%E2%80%A2+RailPulse+%E2%80%A2+CropPulse;FastAPI+%E2%80%A2+Django+REST+%E2%80%A2+PyTorch+%E2%80%A2+XGBoost+%E2%80%A2+LangGraph+%E2%80%A2+React;Explainable+AI+(SHAP+%26+Grad-CAM)+%26+Zero-Hallucination+RAG+Agents;295+DSA+Problems+Solved+on+LeetCode+%7C+Seeking+AI%2FML+%26+SDE+Internships" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=00F2FE&center=true&vCenter=true&random=false&width=820&lines=AI+%26+Backend+Software+Engineer+%7C+B.Tech+CSE+(AIML)+%40+Aditya+University;Ex-Software+Dev+%26+AI+Intern+%40+Eduexpose+%7C+1st+Place+HacXLerate+2026;GeoMind+AI+%E2%80%A2+RentTogether+%E2%80%A2+CropPulse+%E2%80%A2+344+Automated+Pytest+Tests;FastAPI+%E2%80%A2+Django+DRF+%E2%80%A2+PyTorch+%E2%80%A2+XGBoost+%E2%80%A2+LangGraph+%E2%80%A2+PostgreSQL+pgvector;295+LeetCode+Solved+%7C+5-Star+HackerRank+(Python%2C+SQL%2C+Problem+Solving)" alt="Typing SVG" />
   </a>
 
   <br/><br/>
@@ -30,8 +30,8 @@
   </p>
 
   <p align="center">
-    <strong>🎓 B.Tech in Artificial Intelligence & Machine Learning @ Aditya University (2024–2028) &bull; 📊 CGPA: 9.20 / 10</strong><br/>
-    <strong>📍 Eluru, Andhra Pradesh, India &bull; 🌐 Open to Remote & Relocation &bull; 🎯 Target: AI/ML Engineer &bull; Software Engineer Intern</strong>
+    <strong>🎓 B.Tech CSE (AI &amp; Machine Learning) @ Aditya University (2024–2028) &bull; 📊 CGPA: 9.04 / 10.00</strong><br/>
+    <strong>💼 Ex-Intern @ Eduexpose &bull; 🏆 1st Place HacXLerate 2026 Round 1 (Team AGIX) &bull; 🎯 Seeking AI/ML &amp; Backend SDE Roles</strong>
   </p>
 
 </div>
@@ -40,81 +40,65 @@
 
 ### 👨‍💻 Engineering Identity & Recruiter Snapshot
 
-I am a **Third-Year B.Tech AIML undergraduate** at **Aditya University** (**9.20 / 10 CGPA**) focused on **building end-to-end, production-deployed AI products and scalable backend systems**. I combine **machine learning & explainable AI (XGBoost, PyTorch, SHAP, LangGraph, RAG)** with **production systems engineering (FastAPI, Django REST, PostgreSQL concurrency, MongoDB Atlas, Docker, Cloud Run, Vercel)** and **295 DSA problems solved on LeetCode**.
+I am a **Third-Year B.Tech CSE (AIML) undergraduate** at **Aditya University** (**9.04 / 10.00 CGPA**) and former **Software Development & Artificial Intelligence Intern at Eduexpose**. I build **fault-tolerant Python backend services, concurrency-safe PostgreSQL architectures, and explainable Machine Learning & RAG pipelines**, backed by automated **Pytest** test suites and **295+ DSA problems solved on LeetCode**.
 
-| Dimension | Verified Profile Summary |
+| Dimension | Verified Resume & Profile Summary |
 |:---|:---|
-| **Education** | B.Tech in **Artificial Intelligence & Machine Learning**, Aditya University *(Expected 2028)* &bull; **CGPA: 9.20 / 10.0** |
-| **Core Languages** | **Python** *(Primary)* &bull; **Java** &bull; **TypeScript / JavaScript** &bull; **C++** &bull; **SQL** |
-| **AI, ML & GenAI** | **PyTorch**, **XGBoost**, **Scikit-Learn**, **SHAP (XAI)**, **LangGraph**, **LangChain**, **Google Gemini**, **RAG**, **Grad-CAM** |
-| **Backend & Systems** | **FastAPI**, **Django REST Framework**, AsyncIO, JWT/RBAC, PostgreSQL (`SELECT FOR UPDATE`), Docker |
-| **Frontend & Cloud** | **React 18/19**, **TypeScript**, Vite, Tailwind CSS, TanStack Query, **Google Cloud Run**, **Firebase**, **Vercel**, **Render** |
-| **Problem Solving** | **295 LeetCode Problems Solved** *(188 Easy &bull; 102 Medium &bull; 5 Hard &bull; 80-day best streak)* |
+| **Education** | B.Tech – Computer Science (AI & Machine Learning), **Aditya University** *(2024–2028)* &bull; **CGPA: 9.04 / 10.00** |
+| **Experience** | **Eduexpose** — *Software Development & AI Intern* *(May 2026 – June 2026)* |
+| **Languages** | **Python** *(Primary)* &bull; **Java** &bull; **C++** &bull; **C** |
+| **Backend & Distributed** | **FastAPI**, **Django REST Framework**, Pydantic v2, AsyncIO, JWT/SimpleJWT Rotation, ACID & `SELECT FOR UPDATE` |
+| **AI, ML & Explainability** | **PyTorch**, **XGBoost**, **Scikit-learn**, **LangGraph**, **RAG (`pgvector` & Gemini API)**, **SHAP**, **Grad-CAM** |
+| **Frontend** | **HTML**, **CSS**, **React**, **JavaScript** |
+| **Databases & Testing** | **PostgreSQL (`pgvector`)**, **MySQL**, **MongoDB**, **Cloud Firestore**, **Redis**, **SQL** &bull; **Docker**, **Pytest** *(344 tests across top 3 systems)* |
+| **Honors & DSA** | **1st Place HacXLerate 2026 Round 1 (Team AGIX)** &bull; **295 LeetCode Solved** &bull; **5★ HackerRank** *(Python, SQL, Problem Solving)* |
 
 ---
 
-### 🚀 Flagship Engineering Products & Deployed AI Systems
-
-> Production-oriented platforms combining applied ML/GenAI, concurrency-safe backends, automated test suites, and live cloud deployments.
+### 🚀 Top 3 Flagship Resume Projects
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3 align="left">🚦 GeoMind AI — Urban Traffic & Agentic Decision Platform</h3>
-      <p>Enterprise urban traffic forecasting and decision-support system combining classical ML, <b>SHAP Explainable AI</b>, <b>Google Gemini</b>, and <b>LangGraph</b> state orchestration—requiring zero live traffic sensor inputs.</p>
+    <td width="33.3%" valign="top">
+      <h3 align="left">🚦 01. GeoMind AI</h3>
+      <p><b>High-Throughput Traffic Prediction &amp; Decision Service</b></p>
       <ul>
-        <li><b>ML Performance:</b> XGBoost trained on 53 weather/temporal features achieving <b>R² = 0.9570</b> (MAE 243.22 veh/hr, <b>~1.5 ms</b> inference).</li>
-        <li><b>Agentic & XAI Rigor:</b> LangGraph <code>StateGraph</code> + SHAP <code>TreeExplainer</code> achieving <b>100% intent accuracy & 0% hallucination</b> across 30 benchmark queries.</li>
-        <li><b>Production Scale:</b> Containerized FastAPI on Google Cloud Run, Firestore telemetry, Firebase Hosting, <b>0.0% error rate</b> at 100 concurrent async requests.</li>
+        <li>Trained <b>XGBoost</b> on <b>48,000+</b> hourly observations across 53 features: <b>R² = 0.9570</b> &amp; <b>&lt; 2 ms</b> latency without live road sensors.</li>
+        <li>Architected <b>FastAPI + Pydantic v2</b> (13+ endpoints) with cyclic <b>LangGraph</b> routing, <b>SHAP</b> attributions, and <b>Cloud Firestore</b>.</li>
+        <li>Containerized with <b>Docker</b> and validated across <b>57 Pytest</b> unit/integration tests.</li>
       </ul>
-      <p><b>Stack:</b> <code>Python</code> &bull; <code>FastAPI</code> &bull; <code>XGBoost</code> &bull; <code>SHAP</code> &bull; <code>LangGraph</code> &bull; <code>Gemini</code> &bull; <code>Cloud Run</code> &bull; <code>Firestore</code></p>
+      <p><b>Tools:</b> <code>Python</code> &bull; <code>FastAPI</code> &bull; <code>XGBoost</code> &bull; <code>LangGraph</code> &bull; <code>SHAP</code> &bull; <code>Docker</code></p>
       <p>
-        <a href="https://geomind---ai.web.app"><b>🌐 Live Dashboard</b></a> &bull; 
-        <a href="https://github.com/nittasamith1/geomind-ai"><b>💻 GitHub Repo</b></a>
+        <a href="https://geomind---ai.web.app"><b>🌐 Live</b></a> &bull; 
+        <a href="https://github.com/nittasamith1/geomind-ai"><b>💻 GitHub</b></a>
       </p>
     </td>
-    <td width="50%" valign="top">
-      <h3 align="left">🤝 RentTogether — AI Campus Resource Sharing Platform</h3>
-      <p>Concurrency-safe peer-to-peer equipment rental platform built for verified university campuses, pairing an ML pricing/anomaly engine with ACID-locked booking transactions.</p>
+    <td width="33.3%" valign="top">
+      <h3 align="left">🤝 02. RentTogether</h3>
+      <p><b>Distributed Concurrency-Safe Resource Sharing System</b></p>
       <ul>
-        <li><b>Zero-Collision Concurrency:</b> Verified <b>50 concurrent booking threads &rarr; 1 confirmed, 49 conflicts rejected, 0 double-bookings</b> via PostgreSQL row-level locking (<code>SELECT ... FOR UPDATE</code>).</li>
-        <li><b>Applied ML & XAI:</b> Random Forest fair pricing (<b>&lt;15 ms</b> inference), Isolation Forest fraud scoring (0–100 risk), and curriculum-aware gear recommendations.</li>
-        <li><b>Full-Stack Production:</b> Django 5 DRF + React 18 / TypeScript SPA, institutional OTP/ID gating, QR handover FSM, Cloudinary CDN, Neon Postgres.</li>
+        <li>Multi-tier marketplace backend with <b>Python, Django REST Framework</b>, <b>PostgreSQL</b>, OTP auth, <b>SimpleJWT</b> rotation, and QR handover workflows.</li>
+        <li>Eliminated race conditions via ACID transactions &amp; pessimistic row-level locking (<code>SELECT FOR UPDATE</code>): <b>0 conflicts across 50 concurrent threads</b>.</li>
+        <li>Containerized with <b>Docker</b> and verified across <b>197 automated tests</b>.</li>
       </ul>
-      <p><b>Stack:</b> <code>Python</code> &bull; <code>Django DRF</code> &bull; <code>React</code> &bull; <code>TypeScript</code> &bull; <code>PostgreSQL</code> &bull; <code>Scikit-Learn</code> &bull; <code>Docker</code></p>
+      <p><b>Tools:</b> <code>Python</code> &bull; <code>Django DRF</code> &bull; <code>PostgreSQL</code> &bull; <code>Docker</code> &bull; <code>Pytest</code></p>
       <p>
-        <a href="https://renttogether.vercel.app/"><b>🌐 Live App</b></a> &bull; 
-        <a href="https://renttogether.onrender.com/api/v1/health/"><b>🩺 API Health</b></a> &bull; 
-        <a href="https://github.com/nittasamith1/RentTogether"><b>💻 GitHub Repo</b></a>
+        <a href="https://renttogether.vercel.app/"><b>🌐 Live</b></a> &bull; 
+        <a href="https://github.com/nittasamith1/RentTogether"><b>💻 GitHub</b></a>
       </p>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="left">🚆 RailPulse AI — Railway Operations & Explainable RAG Platform</h3>
-      <p>Dual-model predictive railway intelligence platform indexing <b>8,989 master stations, 5,140 trains, and 417,080 stops</b> with local SHAP attributions and a grounded passenger assistant.</p>
+    <td width="33.3%" valign="top">
+      <h3 align="left">🌿 03. CropPulse</h3>
+      <p><b>Fault-Tolerant Crop Health &amp; Retrieval Backend</b></p>
       <ul>
-        <li><b>Dual XGBoost Engines:</b> Model A next-station ETA achieves <b>2.50 min MAE (R² = 0.9992, 27.2% error reduction)</b>; Model B delay progression achieves <b>2.83 min MAE (28.1% better)</b>.</li>
-        <li><b>Explainable & Grounded AI:</b> SHAP <code>TreeExplainer</code> drivers paired with TF-IDF/cosine RAG over official IRCTC refund charters and zero-hallucination tool calling.</li>
-        <li><b>Verified Quality:</b> FastAPI + React 18 / Vite passenger interface backed by <b>44/44 passing Pytest suite</b> and Docker Compose setup.</li>
+        <li>Built fault-tolerant <b>FastAPI + PostgreSQL</b> backend with JWT auth, thread-safe <b>PyTorch</b> leaf pathology inference, and <b>Grad-CAM</b> explainability.</li>
+        <li>Engineered a low-cost <b>PostgreSQL <code>pgvector</code></b> &amp; <b>Gemini API</b> RAG advisory pipeline with deterministic offline fallback.</li>
+        <li>Validated across <b>90 passing Pytest</b> automated tests with Docker.</li>
       </ul>
-      <p><b>Stack:</b> <code>Python</code> &bull; <code>FastAPI</code> &bull; <code>XGBoost</code> &bull; <code>SHAP</code> &bull; <code>LangChain</code> &bull; <code>RAG</code> &bull; <code>React</code> &bull; <code>Pytest</code></p>
+      <p><b>Tools:</b> <code>Python</code> &bull; <code>PyTorch</code> &bull; <code>FastAPI</code> &bull; <code>PostgreSQL</code> &bull; <code>pgvector</code> &bull; <code>Docker</code></p>
       <p>
-        <a href="https://github.com/nittasamith1/RailPulse"><b>💻 GitHub Repo</b></a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="left">🌿 CropPulse AI — Precision Crop Intelligence Platform</h3>
-      <p>Full-stack enterprise AgriTech AI system delivering deep-learning leaf disease diagnosis, soil moisture modeling, 7-day weather risk assessment, and precision irrigation scheduling.</p>
-      <ul>
-        <li><b>Computer Vision & XAI:</b> PyTorch <b>EfficientNet-B0 + Grad-CAM</b> heatmaps classifying <b>38 crop leaf diseases</b> with thread-safe singleton inference.</li>
-        <li><b>Multi-Model Intelligence:</b> XGBoost/Random Forest soil moisture regressor, Open-Meteo weather caching, and multi-factor agronomic risk scoring.</li>
-        <li><b>Async Cloud Backend:</b> FastAPI + async Motor (<b>MongoDB Atlas + GridFS</b>), JWT refresh auth, Leaflet.js GIS farm maps, and auto-generated PDF reports.</li>
-      </ul>
-      <p><b>Stack:</b> <code>Python</code> &bull; <code>FastAPI</code> &bull; <code>PyTorch</code> &bull; <code>XGBoost</code> &bull; <code>MongoDB Atlas</code> &bull; <code>Leaflet.js</code> &bull; <code>Docker</code></p>
-      <p>
-        <a href="https://crop-pulse-agriculture-ai.vercel.app"><b>🌐 Live Application</b></a> &bull; 
-        <a href="https://github.com/nittasamith1/CropPulse-Agriculture-AI"><b>💻 GitHub Repo</b></a>
+        <a href="https://crop-pulse-agriculture-ai.vercel.app"><b>🌐 Live</b></a> &bull; 
+        <a href="https://github.com/nittasamith1/CropPulse-Agriculture-AI"><b>💻 GitHub</b></a>
       </p>
     </td>
   </tr>
@@ -122,15 +106,16 @@ I am a **Third-Year B.Tech AIML undergraduate** at **Aditya University** (**9.20
 
 ---
 
-### 🔬 Applied ML, Data Engineering, Core Systems & DSA
+### 🔬 Additional Applied ML, Systems & DSA Repositories
 
-| Project | Domain & Engineering Focus | Core Tech Stack | Repository |
+| Project | Engineering Focus | Core Tech Stack | Repository |
 |:---|:---|:---|:---|
-| **Credit Card Fraud Detection** | Extreme class-imbalance ML classification with SMOTE & precision-recall tuning | `Python` &bull; `Scikit-Learn` &bull; `SMOTE` | [Repo](https://github.com/nittasamith1/intelligent-credit-card-fraud-detection) |
+| **RailPulse AI** | Dual XGBoost ETA/delay forecasting (8,989 stations, R² = 0.9992), SHAP & RAG (44/44 Pytest) | `Python` &bull; `FastAPI` &bull; `XGBoost` &bull; `SHAP` | [Repo](https://github.com/nittasamith1/RailPulse) |
+| **Credit Card Fraud Detection** | ML classification on severely imbalanced data using SMOTE & precision-recall tuning | `Python` &bull; `Scikit-learn` &bull; `SMOTE` | [Repo](https://github.com/nittasamith1/intelligent-credit-card-fraud-detection) |
 | **Revenue Intelligence Platform** | RFM customer segmentation & ARIMA time-series revenue forecasting | `Python` &bull; `Pandas` &bull; `ARIMA` &bull; `Seaborn` | [Repo](https://github.com/nittasamith1/revenue-intelligence-platform) |
-| **Smart Task Scheduler** | Concurrent priority-queue execution with custom Comparators & persistence | `Core Java` &bull; `Multithreading` &bull; `OOP` | [Repo](https://github.com/nittasamith1/smart-task-scheduler-java) |
+| **Smart Task Scheduler** | Concurrent priority-queue execution with custom Comparators & file persistence | `Java` &bull; `Multithreading` &bull; `OOP` | [Repo](https://github.com/nittasamith1/smart-task-scheduler-java) |
 | **Expenses Tracker Pro** | Enterprise Python applying SOLID & GoF patterns (Singleton, Repository, Strategy) | `Python` &bull; `SOLID` &bull; `Design Patterns` | [Repo](https://github.com/nittasamith1/Expenses-Tracker-Pro) |
-| **Predictive Maintenance** | Industrial machine failure classification with mutual-info feature selection | `Python` &bull; `XGBoost` &bull; `ML` | [Repo](https://github.com/nittasamith1/Predictive-Maintenance-using-XGBoost) |
+| **Predictive Maintenance** | Industrial machine failure classification with mutual-info feature selection | `Python` &bull; `XGBoost` &bull; `Scikit-learn` | [Repo](https://github.com/nittasamith1/Predictive-Maintenance-using-XGBoost) |
 | **Smart Logistics Analytics** | End-to-end supply chain pipeline, SQL querying, and Power BI dashboards | `Python` &bull; `SQL` &bull; `Power BI` | [Repo](https://github.com/nittasamith1/Smart-Logistics-Supply-Chain-Analytics) |
 | **LeetCode DSA Archive** | Topic-indexed solutions for 295 solved problems (80-day best streak) | `Java` &bull; `SQL` &bull; `Algorithms` | [Repo](https://github.com/nittasamith1/LeetCode_Problems) |
 
@@ -147,61 +132,42 @@ I am a **Third-Year B.Tech AIML undergraduate** at **Aditya University** (**9.20
 
 ---
 
-### 🛠️ Technical Arsenal
+### 🛠️ Technical Stack
 
-#### 🔹 Languages
+#### 🔹 Programming Languages
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
 </p>
 
-#### 🔹 AI, Machine Learning, Explainability & Generative AI
+#### 🔹 Frontend Web
 <p>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/XGBoost-EB5424?style=flat-square&logo=xgboost&logoColor=white" alt="XGBoost" />
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-Learn" />
-  <img src="https://img.shields.io/badge/SHAP%20(Explainable%20AI)-00C49F?style=flat-square&logo=databricks&logoColor=white" alt="SHAP" />
-  <img src="https://img.shields.io/badge/LangGraph-FF4F00?style=flat-square&logo=diagram-next&logoColor=white" alt="LangGraph" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
-  <img src="https://img.shields.io/badge/Google%20Gemini-4285F4?style=flat-square&logo=google&logoColor=white" alt="Gemini" />
-  <img src="https://img.shields.io/badge/RAG%20%26%20Semantic%20Search-8A2BE2?style=flat-square&logo=openai&logoColor=white" alt="RAG" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
 </p>
 
-#### 🔹 Backend, Frontend, Databases & Cloud Infrastructure
+#### 🔹 AI, Machine Learning, Explainability & Backend
 <p>
   <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
   <img src="https://img.shields.io/badge/Django%20REST-092E20?style=flat-square&logo=django&logoColor=white" alt="Django DRF" />
-  <img src="https://img.shields.io/badge/React%2018%2F19-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
-  <img src="https://img.shields.io/badge/Tailwind%20CSS-38B2AC?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind" />
-  <img src="https://img.shields.io/badge/PostgreSQL%20(Neon)-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MongoDB%20Atlas-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/XGBoost-EB5424?style=flat-square&logo=xgboost&logoColor=white" alt="XGBoost" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-Learn" />
+  <img src="https://img.shields.io/badge/LangGraph-FF4F00?style=flat-square&logo=diagram-next&logoColor=white" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/SHAP%20(XAI)-00C49F?style=flat-square&logo=databricks&logoColor=white" alt="SHAP" />
+  <img src="https://img.shields.io/badge/Google%20Gemini-4285F4?style=flat-square&logo=google&logoColor=white" alt="Gemini" />
+  <img src="https://img.shields.io/badge/PostgreSQL%20(pgvector)-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
   <img src="https://img.shields.io/badge/Firestore-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firestore" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Google%20Cloud%20Run-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Cloud Run" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
-  <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black" alt="Render" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="Pytest" />
 </p>
-
----
-
-### 🧩 Algorithmic Problem Solving & Computer Science Foundations
-
-```text
-DSA & Systems Foundations (295 LeetCode Problems Solved: 188 Easy · 102 Medium · 5 Hard · 80-Day Best Streak)
-├── Core Structures       : Arrays & Matrix (134+), Strings (57+), Hash Tables (51+), Two Pointers (47+)
-├── Trees & Priority      : Binary Trees, Tries, Segment Trees, Heaps, Priority Queues
-├── Graph & String Algos  : BFS, DFS, KMP, Z-Algorithm, Manacher, Monotonic Stack
-├── Algorithmic Paradigms : Dynamic Programming, Greedy, Sliding Window, Binary Search, Backtracking
-└── CS & Architecture     : OOP & SOLID Principles, Design Patterns, OS Concurrency, ACID DBMS, Networks
-```
 
 ---
 
@@ -230,9 +196,7 @@ DSA & Systems Foundations (295 LeetCode Problems Solved: 188 Easy · 102 Medium 
 
 ---
 
-### 🤝 Let's Connect & Build Together
-
-Actively seeking **AI/ML Engineering Internships**, **Software Engineering (SDE) Internships**, and **Applied AI Research** opportunities.
+### 🤝 Connect
 
 <div align="center">
 
