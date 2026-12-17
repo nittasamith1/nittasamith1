@@ -89,10 +89,10 @@ I am a **Third-Year B.Tech CSE (AIML) undergraduate** at **Aditya University** (
     </td>
     <td width="33.3%" valign="top">
       <h3 align="left">🌿 03. CropPulse</h3>
-      <p><b>Fault-Tolerant Crop Health &amp; Retrieval Backend</b></p>
+      <p><b>AI Crop Diagnostics &amp; pgvector Retrieval Backend</b></p>
       <ul>
-        <li>Built fault-tolerant <b>FastAPI + PostgreSQL</b> backend with JWT auth, thread-safe <b>PyTorch</b> leaf pathology inference, and <b>Grad-CAM</b> explainability.</li>
-        <li>Engineered a low-cost <b>PostgreSQL <code>pgvector</code></b> &amp; <b>Gemini API</b> RAG advisory pipeline with deterministic offline fallback.</li>
+        <li>Built fault-tolerant <b>FastAPI + PostgreSQL</b> backend with JWT auth, <b>PyTorch MobileNetV2</b> leaf diagnostics + <b>Grad-CAM</b> heatmaps, and <b>Random Forest</b> risk scoring (<b>84.3% accuracy</b>).</li>
+        <li>Engineered a <b>Sentence Transformers + PostgreSQL <code>pgvector</code></b> &amp; <b>Gemini API</b> RAG advisory pipeline with deterministic offline fallback.</li>
         <li>Validated across <b>90 passing Pytest</b> automated tests with Docker.</li>
       </ul>
       <p><b>Tools:</b> <code>Python</code> &bull; <code>PyTorch</code> &bull; <code>FastAPI</code> &bull; <code>PostgreSQL</code> &bull; <code>pgvector</code> &bull; <code>Docker</code></p>
